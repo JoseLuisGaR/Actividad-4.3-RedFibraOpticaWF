@@ -1,0 +1,12 @@
+# Red de ejemplo para "Cargar red .txt…"
+# NODOS <nombres sin espacios>
+# TRAMO <a> <b> <metros>
+NODOS Caseta Casa1 Casa2 Casa3 Parque Cancha
+TRAMO Caseta Casa1 18
+TRAMO Caseta Parque 25
+TRAMO Casa1 Casa2 12
+TRAMO Casa2 Casa3 12
+TRAMO Casa1 Parque 20
+TRAMO Casa3 Cancha 30
+TRAMO Parque Cancha 22
+TRAMO Casa2 Parque 15
